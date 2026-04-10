@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
@@ -8,16 +9,17 @@
 <body>
     <!-- implementation de la barre de navigation -->
 <section>
+    <nav> 
     <div>
         <h1>Restaurant Delice</h1>
     </div>
-    <nav>
+    
         <ul>
-            <li> <a href="">Aceuill</a></li>
-            <li> <a href="">A-Propos</a></li>
-            <li> <a href="">Menu</a></li>
-            <li> <a href="">Galerie</a></li>
-            <li> <a href="">Contact</a></li>
+            <li> <a href="#Aceuill">Aceuill</a></li>
+            <li> <a href="#A-Propos">A-Propos</a></li>
+            <li> <a href="Menu">Menu</a></li>
+            <li> <a href="#Galerie">Galerie</a></li>
+            <li> <a href="#Contact">Contact</a></li>
 
         </ul>
     </nav>
@@ -25,7 +27,7 @@
 
 
           <!-- implementation de la rubrique ou section acceuil  -->
-      <section>
+      <section id="Aceuill">
                   <div>
                     <h1>Bienvenue au restaurant delice </h1>
 <p>Découvrez des plats savoureux et une ambiance chaleureuse</p>
@@ -33,7 +35,7 @@
 </div>
       </section>
       <!-- implementation de la section a propos  -->
-       <section>
+       <section id="A-Propos">
         <div>
             <p>Restaurant Délice vous accueille dans un cadre chaleureux et moderne, idéal pour partager des moments inoubliables en famille, entre amis ou entre collègues. Notre équipe met un point d’honneur à vous offrir un service de qualité, rapide et attentionné. Nous proposons une cuisine variée, alliant saveurs locales et inspirations internationales, préparée avec des ingrédients frais et soigneusement sélectionnés. Chaque plat est conçu pour éveiller vos papilles et vous offrir une expérience culinaire unique. Chez Restaurant Délice, votre satisfaction est notre priorité absolue.</p>
             <p>
@@ -42,26 +44,36 @@
         </div>
        </section>
         <!-- implementation de la section Menu  -->
-         <section>
+         <section id="Menu">
             <div>
                 <p>
                     <table border="1">
                         <tr>
-                            <td>Non des plats</td>
-                            <td>prix en F cfa</td>
+                            <th>Non des plats</th>
+                            <th>prix en F cfa</th>
                         </tr>
                         <tr>
-                            <td>Brochettes de boeuf</td>
-                            <td>4 000</td>
+                            <th>Brochettes de boeuf</th>
+                            <th>4 000</th>
                         </tr>
                         <tr>
-                            <td>Burger maison</td>
-                            <td>5500</td>
+                            <th>Burger maison</th>
+                            <th>5500</th>
                         </tr>
                     </table>
                 </p>
             </div>
          </section>
+
+    <!-- implementation de la rubrique ou section Galerie  -->
+      <section id="Galerie">
+                  <div>
+                    <h1>Bienvenue au restaurant delice </h1>
+<p>Découvrez des plats savoureux et une ambiance chaleureuse</p>
+
+</div>
+      </section>
+
          <!-- implementation de la section image  -->
           <section>
             <img src="assets/1.jpeg" alt="">
@@ -69,7 +81,7 @@
             <img src="assets/3.jpeg" alt="">
           </section>
           <!-- implementation de la section Contact -->
-           <form action="">
+           <form action="" id="Contact">
             <label for="">adress e mail</label>
             <input type="email" name="" id="">
             <label for="">mot de pass</label>
